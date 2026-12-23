@@ -5,35 +5,32 @@ permalink: /projects/
 author_profile: true
 ---
 
-## PRISM: Process-Reward-Guided Routing for Visual Reasoning
-<!-- **Advisor: [Dr. Weizi Li](https://weizi-li.github.io/), [Fluidic City Lab](https://fluidic-city.github.io/), University of Tennessee** -->
+## Agentic AI for Autonomous Scientific Microscopy
 
-A routing framework that dynamically allocates visual reasoning queries between small and large Vision-Language Models. PRISM uses learned process-reward signals to decide when a smaller model suffices and when to escalate to a larger one, optimizing the accuracy–efficiency tradeoff through adaptive inference.
+Electron-microscopy experiments depend on expert operators and scarce instrument time. As part of the ATHENA team (NSF), I work on AI agents that help run them. A LangGraph supervisor breaks a scientific goal into tasks for specialized agents, which control the microscope through typed MCP tools. Simulated microscopes share the same interface as real ones, so workflows can be tested without instrument time. [[Open-source framework]](https://github.com/pycroscopy/asyncroscopy)
 
-## Perception-Driven Bimanual Robotic Manipulation
-<!-- **Advisor: [Dr. Jindong Tan](https://tickle.utk.edu/bme/faculty/jindong-tan/), University of Tennessee** -->
+## Causality and Counterexamples in Multimodal AI
 
-Research on bimanual robotic grasping and manipulation for delicate medical applications. Combines Vision-Language Models with imitation learning for embodied AI, including dataset development and training/evaluation pipelines for perception-driven policies.
+When a model answers a question about cause and effect in a video, did it infer the physical cause or pick up a shortcut in the data? I study how shortcut learning hides in training and test data, and how targeted counterexamples address it.
 
+## Person Re-Identification
 
-## 2D/3D Co-Simulation Environment
-<!-- **Advisor: [Dr. Weizi Li](https://weizi-li.github.io/), [Fluidic City Lab](https://fluidic-city.github.io/), University of Tennessee** -->
-
-A traffic co-simulation framework that generates elevation-aware 3D road networks from real-world GIS data to support large-scale traffic flow simulation and high-fidelity vehicle dynamics evaluation.
+Detection, tracking, and identification of people across cameras, days, and unseen sites, under occlusion and clothing change. I research, train, and optimize models across the pipeline.
 
 ## MIAT: Maneuver-Intention-Aware Transformer
-<!-- **Advisor: [Dr. Weizi Li](https://weizi-li.github.io/), [Fluidic City Lab](https://fluidic-city.github.io/), University of Tennessee** -->
 
-A mixed-traffic trajectory prediction framework that integrates maneuver-intention awareness with spatiotemporal interaction modeling. Achieved 11.1% improvement in long-horizon predictions by explicitly modeling driver maneuver intentions through spatio-temporal attention. [[Paper]](https://arxiv.org/abs/2504.05059)
+A transformer for long-horizon vehicle trajectory prediction in mixed traffic that models drivers' intended maneuvers. Tuning its intention-awareness mechanism improved long-horizon predictions by 11.1%, with a modest drop in short-horizon performance. Published at IROS 2025. [[Paper]](https://arxiv.org/abs/2504.05059) [[Code]](https://github.com/cpraskoti/MIAT)
 
-## Metahuman Interview Agent
+## 2D/3D Traffic Co-Simulation from GIS Data
 
-A multimodal interview agent (speech-to-text, text-to-speech, LLM) that conducts STAR-style interviews and produces rubric-based feedback; packaged as a reusable service with evaluation checklists.
+A platform that uses publicly available GIS data to build digital twins of road networks in both 2D and 3D, run high-fidelity traffic co-simulation, and test traffic policies.
 
-## Continual Learning with Hard Attention Parameter Masking
+## Bimanual Robotic Manipulation
 
-Research on enabling neural networks to learn new image classification tasks without catastrophic forgetting by using hard attention mechanisms to selectively mask and protect important parameters.
+Bimanual robot hands designed to grasp and sort surgical tools, using vision-language-action models, digital twins, and training data creation.
 
-## ECC Encrypted Ad-hoc Sensor Network
+## Earlier Projects
 
-Weather data collection network deployed over Kathmandu Valley demonstrating the efficiency of Elliptic Curve Cryptography (ECC) over RSA for resource-constrained embedded systems in wireless sensor networks.
+- **Metahuman Interview Agent:** A voice-based interview agent (speech-to-text, LLM, text-to-speech) that conducts STAR-style interviews and gives rubric-based feedback.
+- **Continual Learning with Hard Attention Parameter Masking:** Helps neural networks learn new image classification tasks without forgetting earlier ones. Published at IOEGC 2024.
+- **ECC Encrypted Ad-hoc Sensor Network:** A weather data collection network over Kathmandu Valley that showed the efficiency of elliptic curve cryptography over RSA for embedded systems.

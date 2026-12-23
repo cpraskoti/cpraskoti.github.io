@@ -8,64 +8,80 @@ author_profile: true
 <style>
 .experience-header {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
+    gap: 0 1em;
     margin-bottom: 0.5em;
 }
 .experience-date {
     font-style: italic;
-    color: #666;
+    opacity: 0.75;
 }
 </style>
 
 ## Research Experience
 
-<!-- ### Research Assistant
+### Agentic AI for Autonomous Scientific Microscopy
 <div class="experience-header">
-    <div><strong>Medical Robotics Lab, <a href="https://tickle.utk.edu/bme/faculty/jindong-tan/" target="_blank">Dr. Jindong Tan</a>, University of Tennessee</strong></div>
-    <div class="experience-date">Aug 2025 – Present</div>
+<div><strong>ATHENA, NSF</strong></div>
+<div class="experience-date">Oct 2026 – Present</div>
 </div>
 
-- Researching perception-driven bimanual robotic grasping and manipulation for delicate medical applications
-- Working with Vision-Language Models and embodied AI — imitation learning, dataset development, and training/evaluation pipelines -->
+- **Multi-agent system:** Working on AI agents that help run electron-microscopy experiments, which depend on expert operators and scarce instrument time; a LangGraph supervisor breaks a scientific goal into tasks for specialized agents.
+- **Instrument control:** Agents operate the microscope through an MCP tool layer that discovers connected devices and exposes commands such as imaging, stage movement, and spectroscopy as typed tools, with restricted commands blocked.
+- **Digital twins:** Physics-based simulated microscopes share one control interface with real instruments from different vendors, so agent workflows, data access, and image analysis can be tested without instrument time.
 
-### Research Assistant
+### Graduate Research Assistant
 <div class="experience-header">
-    <div><strong><a href="https://fluidic-city.github.io/" target="_blank">Fluidic City Lab</a>, <a href="https://weizi-li.github.io/" target="_blank">Dr. Weizi Li</a>, University of Tennessee</strong></div>
-    <div class="experience-date">Aug 2024 – Current</div>
+<div><strong>University of Tennessee, Knoxville</strong></div>
+<div class="experience-date">Aug 2024 – Present</div>
 </div>
 
-- PRISM, a process-reward-guided routing framework that dynamically allocates visual reasoning queries between small and large Vision-Language Models, optimizing the accuracy–efficiency tradeoff through learned reward signals and adaptive inference
-- MIAT ([paper](https://arxiv.org/abs/2504.05059)), a maneuver-intention-aware transformer for vehicle trajectory prediction; achieved 11.1% improvement in long-horizon performance vs. baseline through spatio-temporal attention (accepted at IROS 2025)
-- Developed a 2D/3D co-simulation environment for large-scale traffic flow and high-fidelity vehicle dynamics from GIS data
+- **Person re-identification:** Develop detection, tracking, and identification of people across cameras, days, and unseen sites under occlusion and clothing change; research, train, and optimize models across pipeline modules.
+- **Causality and counterexamples in multimodal AI:** Research whether multimodal systems infer physical causes or exploit shortcuts; uncover shortcut learning, study the causality of events, and show how targeted counterexamples address it.
+- **Trajectory prediction:** Research a maneuver-intention-aware transformer for long-horizon trajectory prediction ([IROS 2025](https://arxiv.org/abs/2504.05059)); implemented a platform that uses publicly available GIS data to build digital twins of road networks in both 2D and 3D, perform high-fidelity traffic co-simulation, and test traffic policies.
+- **Robotic manipulation:** Worked on bimanual robot hands designed to grasp and sort surgical tools using vision-language-action models, digital twins, and training data creation.
 
----
+## Work Experience
 
-## Industry Experience
+### Graduate Teaching Assistant
+<div class="experience-header">
+<div><strong>Deep Learning Course, University of Tennessee</strong></div>
+<div class="experience-date">Jan 2026 – May 2026</div>
+</div>
 
 ### Lead Machine Learning Engineer
 <div class="experience-header">
-    <div><strong><a href="https://nepal.olivegroup.io/" target="_blank">Olive Group</a></strong></div>
-    <div class="experience-date">Jul 2023 – Jul 2024</div>
+<div><strong><a href="https://olivegroup.io/">Olive Group – Hiup Solutions</a></strong></div>
+<div class="experience-date">Jul 2023 – Jul 2024</div>
 </div>
 
-- Built an LLM prompt-to-video generation system for safety training courses; developed a retrieval-augmented workflow over prompts, scripts, and media assets
-- Led ML engineering execution (design reviews, experimentation, code reviews, deployment) for a team of 3 engineers and partnered with full-stack, DevOps, and product teams to deliver production releases
+- **Prompt-to-video generation:** Worked on a retrieval-augmented LLM pipeline that streamlined asset retrieval, text-to-speech, and asset compilation to generate safety-training course videos.
+- **Technical leadership:** Led the ML team through design, development, experiments, and deployment with product teams.
 
 ### Machine Learning Engineer
 <div class="experience-header">
-    <div><strong><a href="https://fusemachines.com/" target="_blank">Fusemachines Inc.</a></strong></div>
-    <div class="experience-date">Dec 2019 – Jul 2023</div>
+<div><strong><a href="https://fusemachines.com/">Fusemachines</a></strong></div>
+<div class="experience-date">Dec 2019 – Jul 2023</div>
 </div>
 
-- Built multivariate forecasting pipelines for 400+ video game SKUs across territories and retailers at week-to-month horizons; what-if analysis and promotion planning for multi-million revenue streams via backtesting and production deployment
-- Built a conversational agent for a school management platform; delivered a beta used by 4 schools by integrating intent classification, entity resolution, and a structured knowledge layer (graph/relational data)
-- Developed semi-supervised encoder–decoder models for protein–disease association discovery using large-scale biomedical datasets in collaboration with biopharma researchers
+- **Conversational AI:** Worked on a conversational agent for a school-management platform that answers questions from a knowledge graph database.
+- **Time-series forecasting:** Worked on a multivariate time-series pipeline to predict sales for a video-game publisher, supporting what-if analysis and promotion planning for 400+ SKUs across territories and platforms.
+- **Biomedical discovery:** Worked with biopharma researchers to develop semi-supervised learning models that find protein–disease associations for muscle-rejuvenation drug discovery.
+- **Mentorship:** Taught and mentored ML apprentices, guiding machine learning projects from design to deployment.
 
-### ML/Python Instructor & Mentor
+## Education
+
 <div class="experience-header">
-    <div><strong><a href="https://fusemachines.com/" target="_blank">Fusemachines Inc.</a></strong></div>
-    <div class="experience-date">Aug 2022 – Jul 2023</div>
+<div><strong>Ph.D., Computer Science</strong>, University of Tennessee, Knoxville</div>
+<div class="experience-date">Aug 2024 – Present</div>
 </div>
-
-- Mentored 8 ML apprentices in a 3-month program; taught math foundations and applied ML (CV, NLP, time-series) with emphasis on reproducible experimentation and project delivery
+<div class="experience-header">
+<div><strong>M.S., Computer Engineering (Data Science &amp; Analytics)</strong>, Tribhuvan University, Nepal</div>
+<div class="experience-date">Jun 2022 – May 2024</div>
+</div>
+<div class="experience-header">
+<div><strong>B.E., Electronics &amp; Communication Eng.</strong>, Tribhuvan University <em>(government merit scholarship)</em></div>
+<div class="experience-date">Nov 2015 – Sep 2019</div>
+</div>

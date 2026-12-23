@@ -6,40 +6,29 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I'm a graduate research student in Computer Science at the University of Tennessee. I work on multimodal reasoning and adaptive inference in foundation models (LLM, VLM, VLA), with applications in visual reasoning and decision-making.
+I'm a Ph.D. student in Computer Science at the University of Tennessee, Knoxville. My research covers multimodal learning, person re-identification, and agentic AI. My dissertation focuses on causality and counterfactual reasoning in multimodal learning: when do models infer the real cause of an event, and when do they rely on shortcuts?
 
-Before graduate school, I worked as an ML engineer for 4 years building production systems including LLM-based generation workflows, conversational AI agents, and forecasting pipelines. I approach research the same way I approached production systems: reproducible experiments, rigorous evaluation, and methods that hold up beyond the benchmark.
+Before my Ph.D., I worked for 4+ years as a machine learning engineer, developing and deploying full-stack ML software for forecasting, conversational agents, and information retrieval. I worked across diverse teams and rose to lead ML engineer.
 
-## Technical Skills
+[Resume (PDF)](/assets/pdf/CV.pdf){: .btn .btn--primary}
 
-**Research Areas:** Multimodal Reasoning, Foundational Models(LLM,VLM,VLA)
+## Current Research
 
-**ML/DL:** PyTorch, TensorFlow, Transformers, LLMs, VLMs, RAG, Embeddings, Ranking/Retrieval, NLP, Computer Vision, Time-Series
+- **[Causality and counterexamples in multimodal AI](/projects/#causality-and-counterexamples-in-multimodal-ai):** whether multimodal systems infer physical causes or exploit shortcuts, and how targeted counterexamples help.
+- **[Agentic AI for scientific microscopy](/projects/#agentic-ai-for-autonomous-scientific-microscopy):** AI agents that help run electron-microscopy experiments.
+- **[Person re-identification](/projects/#person-re-identification):** recognizing the same person across cameras, days, and unseen sites.
 
-**Languages & Core:** Python, C/C++, SQL
+## Skills
 
-**MLOps & Software:** Docker, Kubernetes, CI/CD, MLflow, HuggingFace, REST APIs, Model Serving
-
-**Cloud & Data:** AWS, Azure, PostgreSQL, MongoDB, Neo4j, Vector Search
-
-## [RESUME](/assets/pdf/CV.pdf)
+- **Research:** Multimodal learning, foundation models, vision-language models, causal reasoning, person re-identification
+- **Applied AI:** Time-series forecasting, RAG, AI agents, model fine-tuning, evaluation, deployment, monitoring
+- **Engineering:** Python, C/C++, SQL, PyTorch, MLflow, Docker, Kubernetes, CI/CD, REST APIs, cloud platforms
 
 ## News
 
-<!-- **August 2025** - Joined Medical Robotics Lab under Dr. Jindong Tan, working on perception-driven bimanual robotic manipulation -->
-
-**July 2025** - Paper accepted at IROS 2025: "MIAT: Maneuver-Intention-Aware Transformer for Spatio-Temporal Trajectory Prediction" [[Pdf]](https://arxiv.org/abs/2504.05059)
-
-**August 2024** - Started PhD in Computer Science at University of Tennessee, Knoxville
-
-**July 2024** - Completed position as Lead ML Engineer at Olive Group
-
-**September 2023** - Promoted to Lead Machine Learning Engineer at Olive Group
-
-**July 2023** - Joined Olive Group as Machine Learning Engineer
-
-**July 2023** - Completed position as Machine Learning Engineer Level III at Fusemachines
-
-**December 2019** - Joined Fusemachines as Junior Machine Learning Engineer
-
-
+- **October 2026:** Started working on agentic AI for autonomous scientific microscopy (ATHENA, NSF).
+- **August 2026:** New preprint, "MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification" [[arXiv]](https://arxiv.org/abs/2608.13463)
+- **January 2026:** Graduate Teaching Assistant for the Deep Learning course, Spring 2026.
+- **October 2025:** Presented MIAT at IROS 2025 in Hangzhou, China. [[Talk]](/talks/2025-iros-miat)
+- **July 2025:** MIAT accepted at IROS 2025. [[Paper]](https://arxiv.org/abs/2504.05059) [[Code]](https://github.com/cpraskoti/MIAT)
+- **August 2024:** Started my Ph.D. in Computer Science at the University of Tennessee, Knoxville.

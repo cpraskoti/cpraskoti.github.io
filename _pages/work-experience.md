@@ -92,7 +92,7 @@ A model can give the right answer about an event for the wrong reason. My Ph.D. 
 - **Prompt-to-video generation:** Developed a retrieval-augmented LLM pipeline that turns prompts into safety-training videos for schools and industries in Europe.
 - **Retrieval and asset compilation:** Used semantic similarity search over prompts, scripts, and media assets to find the right material, and automated text-to-speech and assembly of the final video.
 - **Document understanding:** Worked on OCR and information extraction for large book collections, using object detection and table recognition.
-- **Leadership and collaboration:** Led ML work from design to deployment in collaboration with full-stack developers and product managers, and helped recruit and interview new engineers.
+- **Leadership and collaboration:** Led ML work from design to deployment through cross-functional collaboration with diverse full-stack, product, and management teams, and helped recruit and interview new engineers.
 
 ### Machine Learning Engineer
 <div class="experience-header">
